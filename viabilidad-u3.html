@@ -1,0 +1,720 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Viabilidad, Financiamiento y Hito 3 (Unidad 3) - Huellas al Lodo</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+<body>
+    <!-- ===== Sidebar lateral colapsable ===== -->
+    <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+    <aside class="sidebar" id="sidebar" aria-label="Índice del sitio">
+      <div class="sidebar-header">
+        <div class="sb-brand">
+          <img src="logo-perros.png" alt="Logo">
+          Huellas al Lodo
+        </div>
+        <button class="sidebar-close" id="sidebarClose" title="Cerrar" aria-label="Cerrar menú">&times;</button>
+      </div>
+      <nav>
+        <a href="index.html" class="sb-link" data-page="inicio"><span class="sb-num">1</span>Inicio</a>
+
+        <div class="sb-group-label">Investigación</div>
+        <div class="sb-sub">
+          <a href="antecedentes.html" class="sb-link" data-page="antecedentes"><span class="sb-num">2</span>Antecedentes</a>
+          <a href="terreno.html" class="sb-link" data-page="terreno"><span class="sb-num">3</span>Terreno</a>
+          <a href="hallazgos.html" class="sb-link" data-page="hallazgos"><span class="sb-num">4</span>Hallazgos</a>
+          <a href="problema.html" class="sb-link" data-page="problema"><span class="sb-num">5</span>Problema</a>
+          <a href="requerimientos.html" class="sb-link" data-page="requerimientos"><span class="sb-num">6</span>Requerimientos</a>
+        </div>
+
+        <div class="sb-group-label">Solución</div>
+        <div class="sb-sub">
+          <a href="solucion.html" class="sb-link" data-page="solucion"><span class="sb-num">7</span>Visión general</a>
+          <a href="lluvia-de-ideas.html" class="sb-link" data-page="lluvia-de-ideas"><span class="sb-num">8</span>Lluvia de ideas</a>
+          <a href="propuesta-conceptual.html" class="sb-link" data-page="propuesta-conceptual"><span class="sb-num">9</span>Propuesta Conceptual</a>
+          <a href="prototipado.html" class="sb-link" data-page="prototipado"><span class="sb-num">10</span>Prototipado</a>
+          <a href="reportar.html" class="sb-link" data-page="reportar"><span class="sb-num">10.1</span>Prototipo Interactivo</a>
+          <a href="propuesta-final.html" class="sb-link" data-page="propuesta-final"><span class="sb-num">11</span>Propuesta Final</a>
+          <a href="viabilidad-u3.html" class="sb-link" data-page="viabilidad-u3"><span class="sb-num">11.1</span>Viabilidad y Hito 3 (U3)</a>
+        </div>
+
+        <div class="sb-group-label">Más</div>
+        <div class="sb-sub">
+          <a href="blogs.html" class="sb-link" data-page="blogs"><span class="sb-num">12</span>Blogs</a>
+          <a href="bibliografia.html" class="sb-link" data-page="bibliografia"><span class="sb-num">13</span>Bibliografía</a>
+          <a href="quienes-somos.html" class="sb-link" data-page="quienes-somos"><span class="sb-num">14</span>Quiénes somos</a>
+        </div>
+      </nav>
+    </aside>
+
+    <!-- ===== Barra superior (5 pestañas principales) ===== -->
+    <div class="top-nav">
+      <div class="nav-left">
+        <button class="menu-toggle" id="menuToggle" title="Abrir menú" aria-label="Abrir menú">&#9776;</button>
+        <div class="nav-logo">
+          <img src="logo-perros.png" alt="Logo Huellas al Lodo" class="logo-img">
+          Huellas al Lodo
+        </div>
+        <a href="#" id="darkModeToggle" class="dark-toggle" title="Modo Oscuro">&#127769;</a>
+      </div>
+      <div class="nav-links">
+        <a href="index.html" data-group="inicio">Inicio</a>
+        <a href="solucion.html" data-group="solucion">Solución</a>
+        <a href="blogs.html" data-group="blogs">Blogs</a>
+        <a href="bibliografia.html" data-group="bibliografia">Bibliografía</a>
+        <a href="quienes-somos.html" data-group="quienes-somos">Quiénes somos</a>
+      </div>
+    </div>
+
+<nav class="breadcrumb"><a href="solucion.html">Solución</a> &rsaquo; <a href="propuesta-final.html">Propuesta Final</a> &rsaquo; <b>Viabilidad y Hito 3 (U3)</b></nav>
+
+<div class="main-content"><div class="text-container">
+    <h1>11.1 · Unidad 3: Viabilidad, Financiamiento y Hito 3</h1>
+    <p style="color:#555; text-align:center;">Evaluación y proyección completa de <strong>Huellas al lodo</strong> (CD1201, FCFM — Universidad de Chile): Lean Canvas de 9 bloques, evaluación económica, evolución del prototipo y TRL, postulación simulada a fondos, póster A0, pitch de 6 minutos, Tarea 3 y auditoría metodológica.</p>
+
+    <!-- Índice rápido -->
+    <div class="u3-toc">
+      <a href="#descargas">📂 Entregables</a>
+      <a href="#lean-canvas">🧩 Lean Canvas</a>
+      <a href="#economia">💰 Economía y VAN</a>
+      <a href="#prototipo-trl">🛠️ Prototipo y TRL</a>
+      <a href="#financiamiento">🏛️ Financiamiento</a>
+      <a href="#hito3">🎤 Póster y Pitch</a>
+      <a href="#auditoria">📋 Inventario y Auditoría</a>
+    </div>
+
+    <!-- Banner principal Tarea 3 -->
+    <div class="proto-cta-banner">
+      <div style="flex:1; min-width:220px;">
+        <div style="font-size:12.5px; text-transform:uppercase; letter-spacing:0.08em; color:#E2B897; font-weight:700; margin-bottom:4px;">Documento Integrado — Entrega Final Unidad 3</div>
+        <h3 style="margin:0 0 6px 0; font-size:22px; color:#fff;">📄 Tarea 3: Evaluación y Proyección de la Solución</h3>
+        <p style="margin:0; font-size:14.5px; color:#F7F4F0; line-height:1.5;">
+          Reúne la introducción, Lean Canvas de 9 bloques, cálculo de servilleta, evolución del prototipo, postulación al Fondo Valentín Letelier, procesamiento integrado, referencias APA 7 y anexos.
+        </p>
+      </div>
+      <a href="entregables-u3/06_Hito3_y_Tarea3/06C_Tarea3_Huellas_al_lodo.pdf" target="_blank" class="proto-cta-btn">
+        📄 Ver Tarea 3 (PDF) &rarr;
+      </a>
+    </div>
+
+    <!-- KPIs Clave -->
+    <div class="u3-kpi-grid">
+      <div class="u3-kpi-card">
+        <div class="u3-kpi-value">$9,0 MM</div>
+        <div class="u3-kpi-label">Convenio Comunal / Año</div>
+        <div class="u3-kpi-sub">CVu $4.155.900 · Margen 53,8 %</div>
+      </div>
+      <div class="u3-kpi-card accent-dark">
+        <div class="u3-kpi-value">4 convenios</div>
+        <div class="u3-kpi-label">Punto de Equilibrio</div>
+        <div class="u3-kpi-sub">3,64 exactos · 3,08 con 1 patrocinio</div>
+      </div>
+      <div class="u3-kpi-card accent-green">
+        <div class="u3-kpi-value">+$5,21 MM</div>
+        <div class="u3-kpi-label">VAN con Fondo (12 %)</div>
+        <div class="u3-kpi-sub">VAN privado −$1,29 MM · Recup. Año 3</div>
+      </div>
+      <div class="u3-kpi-card">
+        <div class="u3-kpi-value">TRL 4</div>
+        <div class="u3-kpi-label">Madurez Tecnológica</div>
+        <div class="u3-kpi-sub">Prototipo funcional · 2 iteraciones reales</div>
+      </div>
+    </div>
+
+    <div class="u3-note-box">
+      <strong>Nota de transparencia metodológica:</strong> Todas las cifras económicas corresponden a <strong>supuestos de trabajo</strong> en CLP netos de IVA a precios constantes (no a cotizaciones ni contratos reales). Las etiquetas <span class="u3-badge real">REAL</span>, <span class="u3-badge supuesto">SUPUESTO</span>, <span class="u3-badge muestra">MUESTRA</span> y <span class="u3-badge propuesta">PROPUESTA</span> distinguen explícitamente lo verificado de lo proyectado.
+    </div>
+
+    <!-- =====================================================
+         SECCIÓN 0: DESCARGAS DE ENTREGABLES U3
+         ===================================================== -->
+    <div class="section-header-bar" id="descargas">
+      <h2>📂 Repositorio de Entregables Unidad 3</h2>
+    </div>
+    <p style="color:#555;">Accede directamente a todos los documentos originales, planillas editables con fórmulas y respaldos en Markdown de la Unidad 3 y el Hito 3:</p>
+
+    <div class="u3-downloads-grid">
+      <a href="entregables-u3/06_Hito3_y_Tarea3/06C_Tarea3_Huellas_al_lodo.pdf" target="_blank" class="u3-dl-card primary-dl">
+        <div class="u3-dl-title">📄 06C · Tarea 3 (PDF)</div>
+        <div class="u3-dl-desc">Informe oficial con portada, análisis integrado, referencias APA 7 y anexos.</div>
+        <span class="u3-dl-tag">PDF · Entrega Oficial</span>
+      </a>
+      <a href="entregables-u3/06_Hito3_y_Tarea3/06C_Tarea3_Huellas_al_lodo.docx" download class="u3-dl-card primary-dl">
+        <div class="u3-dl-title">📝 06C · Tarea 3 (Editable)</div>
+        <div class="u3-dl-desc">Versión editable en Word (.docx) con formato Arial 12, márgenes 2 cm e interlineado 1,15.</div>
+        <span class="u3-dl-tag">DOCX · Editable</span>
+      </a>
+      <a href="entregables-u3/03_Evaluacion_economica_Huellas_al_lodo.xlsx" download class="u3-dl-card">
+        <div class="u3-dl-title">📊 03 · Evaluación Económica</div>
+        <div class="u3-dl-desc">Planilla de 8 hojas con 114 fórmulas: Supuestos, CF, CVu, PE, Inversión, Flujo 3 años, Escenarios y Sensibilidad.</div>
+        <span class="u3-dl-tag">XLSX · Fórmulas Dinámicas</span>
+      </a>
+      <a href="entregables-u3/04_Registro_validacion_Huellas_al_lodo.xlsx" download class="u3-dl-card">
+        <div class="u3-dl-title">✅ 04 · Registro de Validación y RIA</div>
+        <div class="u3-dl-desc">Planilla de pruebas en terreno para participantes P01–P20 con cálculo automático de indicadores RIA.</div>
+        <span class="u3-dl-tag">XLSX · Protocolo §7</span>
+      </a>
+      <a href="entregables-u3/06_Hito3_y_Tarea3/06A_Hito3_Contenido_poster_A0.md" target="_blank" class="u3-dl-card">
+        <div class="u3-dl-title">🖼️ 06A · Contenido Póster A0</div>
+        <div class="u3-dl-desc">Jerarquía, proporción 70/30, textos por bloque y lista de 9 recursos gráficos para la Feria de Ideas.</div>
+        <span class="u3-dl-tag">Markdown · Hito 3</span>
+      </a>
+      <a href="entregables-u3/06_Hito3_y_Tarea3/06B_Hito3_Pitch_6min_y_preguntas.md" target="_blank" class="u3-dl-card">
+        <div class="u3-dl-title">🎤 06B · Pitch 6 min y Defensa</div>
+        <div class="u3-dl-desc">Guion cronometrado para 2 expositores (~5:30 min) y banco de 14 preguntas con respuestas.</div>
+        <span class="u3-dl-tag">Markdown · Act. 9.2</span>
+      </a>
+    </div>
+
+    <details class="u3-details">
+      <summary>📑 Ver enlaces a todos los documentos fuente en Markdown (00 a 08)</summary>
+      <div class="u3-details-body">
+        <ul style="margin:0; padding-left:20px; line-height:1.9;">
+          <li><a href="entregables-u3/00_LEEME.md" target="_blank"><strong>00_LEEME.md</strong></a> — Índice general y cifras base de coherencia.</li>
+          <li><a href="entregables-u3/01_Inventario_actividades_U3.md" target="_blank"><strong>01_Inventario_actividades_U3.md</strong></a> — Inventario de las 25 actividades y exigencias de la U3.</li>
+          <li><a href="entregables-u3/02_Catedras_y_Laboratorios/02_Indice_catedras_y_laboratorios.md" target="_blank"><strong>02_Indice_catedras_y_laboratorios.md</strong></a> — Mapa de sesiones de cátedra y laboratorio U3.</li>
+          <li><a href="entregables-u3/02_Catedras_y_Laboratorios/02A_Lean_Canvas_9_bloques.md" target="_blank"><strong>02A_Lean_Canvas_9_bloques.md</strong></a> — Lean Canvas de 9 bloques y las 36 preguntas guía (a–i).</li>
+          <li><a href="entregables-u3/02_Catedras_y_Laboratorios/02B_TRL_y_Dato_a_Relato.md" target="_blank"><strong>02B_TRL_y_Dato_a_Relato.md</strong></a> — Autoevaluación TRL y Actividad 9.1 "Del dato al relato".</li>
+          <li><a href="entregables-u3/03_Evaluacion_economica.md" target="_blank"><strong>03_Evaluacion_economica.md</strong></a> — Actividades 7.1, 7.2, 7.3 y 7.5: servilleta, PE, inversión, flujo y VAN.</li>
+          <li><a href="entregables-u3/04_Prototipo_y_validacion.md" target="_blank"><strong>04_Prototipo_y_validacion.md</strong></a> — Estado real del prototipo, iteraciones, Actividad 8.1 y protocolo de validación.</li>
+          <li><a href="entregables-u3/05_Financiamiento_postulacion.md" target="_blank"><strong>05_Financiamiento_postulacion.md</strong></a> — Fondos según TRL y Ficha de Postulación Simplificada (FVL, Act. 8.2).</li>
+          <li><a href="entregables-u3/07_Supuestos_y_datos_simulados.md" target="_blank"><strong>07_Supuestos_y_datos_simulados.md</strong></a> — Registro de datos reales, muestras, supuestos y pendientes.</li>
+          <li><a href="entregables-u3/08_Auditoria_cumplimiento.md" target="_blank"><strong>08_Auditoria_cumplimiento.md</strong></a> — Matriz de cumplimiento, contraste con rúbrica Hito 3 e inconsistencias.</li>
+        </ul>
+      </div>
+    </details>
+
+    <!-- =====================================================
+         SECCIÓN 1: LEAN CANVAS DE 9 BLOQUES (02A)
+         ===================================================== -->
+    <div class="section-header-bar" id="lean-canvas">
+      <h2>1. Lean Canvas de 9 Bloques (Lab U3-1)</h2>
+      <a href="entregables-u3/02_Catedras_y_Laboratorios/02A_Lean_Canvas_9_bloques.md" target="_blank" class="pdf-btn">📄 Ver 02A completo</a>
+    </div>
+    <p>Evolución desde el Lean Canvas exploratorio de 7 bloques (semana 9) hacia los <strong>9 bloques completos</strong>, integrando el prototipo funcional real, la distinción entre beneficiarios/usuarios/clientes y la estructura financiera del cálculo de servilleta.</p>
+
+    <div class="u3-canvas-grid">
+      <div class="u3-canvas-box">
+        <h4>a. Problema</h4>
+        <p style="margin:0 0 6px;"><strong>1.</strong> Perros y gatos callejeros se alimentan en microbasurales y quedan expuestos a residuos e infecciones sin control veterinario.<br>
+        <strong>2.</strong> Los focos internos no están registrados: el municipio no los ve y las fundaciones no saben dónde acudir.<br>
+        <strong>3.</strong> Los vecinos no reportan porque no hay un canal simple y creen que "no sirve".</p>
+        <p style="margin:0; font-size:12px; color:#666;"><strong>Alternativas actuales:</strong> reclamos municipales sin mapa, grupos de WhatsApp, apps que separan animales de basura.</p>
+      </div>
+      <div class="u3-canvas-box">
+        <h4>d. Solución</h4>
+        <p style="margin:0 0 6px;">Web sin descarga accesible por <strong>QR en el mismo foco</strong>: foto obligatoria + GPS/pin + sector y referencia + tipo, cantidad (y estado) de animales + nivel del basural &rarr; mapa y listado públicos.</p>
+        <p style="margin:0; font-size:12px; color:#666;"><strong>Próximo:</strong> estados de caso e informe mensual para municipio y fundaciones.</p>
+      </div>
+      <div class="u3-canvas-box uvp-box">
+        <h4>c. Propuesta de Valor Única</h4>
+        <p style="margin:0 0 6px;"><strong>"Lo que ves en la calle se convierte en un mapa verificado de los focos donde la basura pone en riesgo a perros y gatos, para que municipio y fundaciones lleguen primero donde más se necesita."</strong></p>
+        <p style="margin:0; font-size:12px; color:#4E7A51;">Para vecinos: reportar en menos de 3 minutos, sin descargar nada.</p>
+      </div>
+      <div class="u3-canvas-box">
+        <h4>g. Ventaja Injusta</h4>
+        <p style="margin:0;">Base de datos geolocalizada propia que cruza animales y microbasurales (crece con cada reporte), conocimiento de terreno en sectores específicos de La Cisterna y respaldo universitario. <em>Hoy es débil y se construye con el piloto.</em></p>
+      </div>
+      <div class="u3-canvas-box">
+        <h4>b. Segmentos</h4>
+        <p style="margin:0;"><strong>Beneficiarios:</strong> perros y gatos callejeros de La Cisterna.<br>
+        <strong>Usuarios:</strong> vecinos y trabajadores (30–60 años).<br>
+        <strong>Early adopters:</strong> quienes ya alimentan animales, locatarios de ferias, voluntarios.<br>
+        <strong>Clientes:</strong> municipalidades (B2G) y patrocinadores RSE.</p>
+      </div>
+      <div class="u3-canvas-box span-2">
+        <h4>f. Métricas Clave</h4>
+        <p style="margin:0;">Reportes válidos/mes · % que reporta sin ayuda en &le;180 s · % con pin útil (&le;50 m) · focos distintos verificados · % de focos atendidos en &le;30 días · animales derivados · usuarios recurrentes · convenios firmados.</p>
+      </div>
+      <div class="u3-canvas-box span-3">
+        <h4>e. Canales</h4>
+        <p style="margin:0;">Señalética QR en paraderos, ferias y esquinas críticas; juntas de vecinos, locatarios y agrupaciones animalistas; redes sociales y difusión municipal; reuniones directas con direcciones de medio ambiente y aseo presentando informes del piloto.</p>
+      </div>
+      <div class="u3-canvas-box span-2">
+        <h4>i. Estructura de Costos</h4>
+        <p style="margin:0;"><strong>Costos fijos:</strong> $17.640.000/año (coordinación, mantención, nube base, difusión, cowork, contabilidad, seguros).<br>
+        <strong>Costo variable:</strong> $4.155.900 por comuna/año (40 QR, 24 visitas, 192 h moderación, 72 h informes, taller, nube, 5 % imprevistos).<br>
+        <strong>Inversión Año 0:</strong> $9.700.000 (MVP + piloto).</p>
+      </div>
+      <div class="u3-canvas-box span-3">
+        <h4>h. Fuentes de Ingresos</h4>
+        <p style="margin:0;"><strong>Convenio comunal anual (B2G):</strong> $9.000.000/año ($750.000/mes por comuna).<br>
+        <strong>Patrocinio RSE (rubro mascotas):</strong> $3.000.000/año desde el Año 2.<br>
+        <strong>Año 0:</strong> fondos concursables (FVL $6,5 MM simulado). Uso 100 % gratuito para vecinos y fundaciones. <strong>Equilibrio: 4 convenios/año.</strong></p>
+      </div>
+    </div>
+
+    <details class="u3-details">
+      <summary>🔍 Cambios respecto del Lean Canvas de la semana 9 y preguntas guía (a–i)</summary>
+      <div class="u3-details-body">
+        <ul style="margin:0 0 12px; padding-left:20px;">
+          <li><strong>Segmentos:</strong> diferenciamos explícitamente beneficiarios (animales), usuarios gratuitos (vecinos), early adopters (quienes ya cuidan/alimentan) y clientes pagadores (municipios y patrocinadores).</li>
+          <li><strong>Solución:</strong> pasamos de una idea conceptual a un prototipo web funcional (<code>reportar.html</code>) con mapa, foto obligatoria, GPS, persistencia en Firebase y dos iteraciones reales.</li>
+          <li><strong>Métricas:</strong> pasamos de "cantidad de reportes" a reportes <em>válidos</em> e indicadores de respuesta institucional (focos atendidos &le;30 días, animales derivados).</li>
+          <li><strong>Ventaja injusta:</strong> reconocemos que el software es replicable; la barrera real se construye acumulando datos territoriales y alianzas.</li>
+          <li><strong>Nuevos bloques (h e i):</strong> incorporación completa de costos fijos, costos variables, precio e inversión con respaldo de planilla.</li>
+        </ul>
+        <p style="margin:0; font-size:13.5px; color:#666;">Las 36 preguntas guía completas (apartados a–i) se encuentran desarrolladas en <a href="entregables-u3/02_Catedras_y_Laboratorios/02A_Lean_Canvas_9_bloques.md" target="_blank"><code>02A_Lean_Canvas_9_bloques.md</code></a>.</p>
+      </div>
+    </details>
+
+    <!-- =====================================================
+         SECCIÓN 2: EVALUACIÓN ECONÓMICA (03)
+         ===================================================== -->
+    <div class="section-header-bar" id="economia">
+      <h2>2. Evaluación Económica: Servilleta, Equilibrio, Flujo y VAN</h2>
+      <div style="display:flex; gap:8px; flex-wrap:wrap;">
+        <a href="entregables-u3/03_Evaluacion_economica_Huellas_al_lodo.xlsx" download class="pdf-btn">📊 Descargar Excel</a>
+        <a href="entregables-u3/03_Evaluacion_economica.md" target="_blank" class="pdf-btn">📄 Ver 03 completo</a>
+      </div>
+    </div>
+    <p>Cubre las actividades <strong>7.1, 7.2, 7.3 y 7.5</strong> (Cátedra y Lab U3-1). La unidad de análisis es <strong>1 convenio comunal anual</strong> (plataforma + 40 letreros QR + verificación en terreno + moderación + informe mensual para municipio y fundaciones). Seguimos la regla de cátedra de no considerar trabajo gratuito ni aportes prestados. <span class="u3-badge supuesto">SUPUESTOS DE TRABAJO</span></p>
+
+    <h3 style="color:#8C5A35; margin-top:22px;">2.1 Variables del cálculo de servilleta y punto de equilibrio (Act. 7.2 y 7.3)</h3>
+    <div class="table-scroll">
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>Variable</th>
+            <th>Valor estimado (CLP)</th>
+            <th>Fuente / razonamiento</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td style="font-weight:bold; color:#5C3A21;">Precio unitario (P)</td>
+            <td style="font-weight:bold;">$9.000.000 / año</td>
+            <td>$750.000/mes por comuna (≈ media jornada profesional municipal). Se justifica si prioriza rutas de limpieza.</td>
+          </tr>
+          <tr>
+            <td style="font-weight:bold; color:#5C3A21;">Costo variable unitario (CVu)</td>
+            <td style="font-weight:bold;">$4.155.900 / convenio</td>
+            <td>40 QR ($600k), 24 visitas ($720k), 192 h moderación ($1.440k), 72 h informes ($648k), taller ($250k), nube ($300k) + 5 % imprevistos ($197.900).</td>
+          </tr>
+          <tr>
+            <td style="font-weight:bold; color:#5C3A21;">Costos fijos anuales (CF)</td>
+            <td style="font-weight:bold;">$17.640.000 / año</td>
+            <td>$1.470.000/mes: coordinación ½ jornada ($650k), mantención ¼ jornada ($400k), cowork ($120k), difusión ($100k), contabilidad ($60k), seguros ($50k), transporte ($50k), hosting base ($40k).</td>
+          </tr>
+          <tr>
+            <td style="font-weight:bold; color:#5C3A21;">Margen unitario (P &minus; CVu)</td>
+            <td style="font-weight:bold; color:#4E7A51;">$4.844.100 (53,8 %)</td>
+            <td>Cada convenio aporta $4,84 MM para cubrir costos fijos.</td>
+          </tr>
+          <tr>
+            <td style="font-weight:bold; color:#5C3A21;">Punto de equilibrio (PE)</td>
+            <td style="font-weight:bold;">3,64 &rarr; 4 convenios / año</td>
+            <td>$32.773.890 en ventas/año. Con 1 patrocinio RSE ($3 MM, margen $2,7 MM) baja a <strong>3,08 convenios</strong>; con 2 patrocinios, a <strong>2,53</strong>.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="u3-note-box">
+      <strong>Reflexión del Punto de Equilibrio (Actividad 7.3):</strong> Necesitamos 4 convenios comunales al año (o 3 más un patrocinio) para no perder dinero. Es alcanzable recién en el Año 2, porque La Cisterna limita con seis comunas con problemas parecidos, pero no en el primero, cuando el proyecto todavía debe demostrar resultados. Para mejorar el equilibrio lo más efectivo es sumar patrocinios y reducir el costo de moderación automatizando la detección de duplicados; bajar el precio, en cambio, empeora fuertemente el resultado.
+    </div>
+
+    <details class="u3-details">
+      <summary>📑 Ver desglose detallado de Costos Fijos, Costo Variable e Inversión Inicial (Año 0: $9.700.000)</summary>
+      <div class="u3-details-body">
+        <p><strong>Inversión Inicial Año 0 ($9.700.000 — MVP + piloto 6 meses en La Cisterna):</strong> financiada con <strong>$6.500.000 de fondo concursable simulado (67 %)</strong> + <strong>$3.200.000 de aporte propio (33 %)</strong>.</p>
+        <div class="table-scroll">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Ítem de Inversión (Año 0)</th>
+                <th>Monto (CLP)</th>
+                <th>Fuente</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>Desarrollo MVP por prestador externo (220 h &times; $10.000)</td><td>$2.200.000</td><td>Fondo (RR.HH. ext.)</td></tr>
+              <tr><td>Asesoría en protección de datos (Ley 19.628 / 21.719)</td><td>$400.000</td><td>Fondo (RR.HH. ext.)</td></tr>
+              <tr><td>Talleres comunitarios y pruebas de usabilidad (&ge;15 vecinos)</td><td>$800.000</td><td>Fondo (Operación)</td></tr>
+              <tr><td>Equipamiento de terreno (2 smartphones + 1 tablet)</td><td>$750.000</td><td>Fondo (Capital)</td></tr>
+              <tr><td>Señalética QR del piloto (40 letreros)</td><td>$600.000</td><td>Fondo (Operación)</td></tr>
+              <tr><td>Difusión impresa ($500k) + Seguridad/fungibles ($500k)</td><td>$1.000.000</td><td>Fondo (Operación)</td></tr>
+              <tr><td>Traslados ($300k) + Informe/cierre ($300k) + Nube ($150k)</td><td>$750.000</td><td>Fondo (Operación)</td></tr>
+              <tr><td>Horas equipo en coordinación piloto (6 &times; $500.000, valorizado)</td><td>$3.000.000</td><td>Aporte propio valorizado</td></tr>
+              <tr><td>Formalización legal (SpA, firma electrónica, notaría)</td><td>$200.000</td><td>Aporte propio</td></tr>
+              <tr style="font-weight:bold;"><td>TOTAL INVERSIÓN INICIAL (I<sub>0</sub>)</td><td>$9.700.000</td><td>67 % Fondo / 33 % Propio</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </details>
+
+    <h3 style="color:#8C5A35; margin-top:26px;">2.2 Flujo de caja a 3 años, recuperación y VAN (Act. 7.3 y 7.5)</h3>
+    <div class="table-scroll">
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>Concepto (CLP)</th>
+            <th>Año 0</th>
+            <th>Año 1</th>
+            <th>Año 2</th>
+            <th>Año 3</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Convenios comunales (Q) / Patrocinios RSE</td><td>Piloto</td><td>2 / 0</td><td>4 / 1</td><td>6 / 2</td></tr>
+          <tr><td>Ingresos por convenios (Q &times; $9 MM)</td><td>—</td><td>$18.000.000</td><td>$36.000.000</td><td>$54.000.000</td></tr>
+          <tr><td>Ingresos por patrocinios RSE</td><td>—</td><td>$0</td><td>$3.000.000</td><td>$6.000.000</td></tr>
+          <tr style="font-weight:bold;"><td>Total Ingresos</td><td>—</td><td>$18.000.000</td><td>$39.000.000</td><td>$60.000.000</td></tr>
+          <tr><td>Costos variables totales (convenios + 10 % patr.)</td><td>—</td><td>&minus;$8.311.800</td><td>&minus;$16.923.600</td><td>&minus;$25.535.400</td></tr>
+          <tr><td>Costos fijos anuales</td><td>—</td><td>&minus;$17.640.000</td><td>&minus;$17.640.000</td><td>&minus;$17.640.000</td></tr>
+          <tr style="font-weight:bold;"><td>Flujo Neto Operacional</td><td>—</td><td style="color:#A94442;">&minus;$7.951.800</td><td style="color:#4E7A51;">+$4.436.400</td><td style="color:#4E7A51;">+$16.824.600</td></tr>
+          <tr><td>Inversión inicial (I<sub>0</sub>)</td><td>&minus;$9.700.000</td><td>—</td><td>—</td><td>—</td></tr>
+          <tr style="font-weight:bold;"><td>Flujo Acumulado</td><td style="color:#A94442;">&minus;$9.700.000</td><td style="color:#A94442;">&minus;$17.651.800</td><td style="color:#A94442;">&minus;$13.215.400</td><td style="color:#4E7A51;">+$3.609.200</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- Gráfico visual de Flujo Acumulado -->
+    <div class="u3-cashflow-chart">
+      <div style="font-weight:800; color:#5C3A21; margin-bottom:8px; font-size:14.5px;">📈 Evolución del Flujo Acumulado (Escenario Base — Recuperación ≈ 2,8 años)</div>
+      <div class="u3-cf-row">
+        <strong>Año 0</strong>
+        <div class="u3-cf-track"><div class="u3-cf-bar-neg" style="width:55%;"></div></div>
+        <span class="u3-cf-val neg">&minus;$9,7 MM</span>
+      </div>
+      <div class="u3-cf-row">
+        <strong>Año 1</strong>
+        <div class="u3-cf-track"><div class="u3-cf-bar-neg" style="width:100%;"></div></div>
+        <span class="u3-cf-val neg">&minus;$17,7 MM</span>
+      </div>
+      <div class="u3-cf-row">
+        <strong>Año 2</strong>
+        <div class="u3-cf-track"><div class="u3-cf-bar-neg" style="width:75%;"></div></div>
+        <span class="u3-cf-val neg">&minus;$13,2 MM</span>
+      </div>
+      <div class="u3-cf-row">
+        <strong>Año 3</strong>
+        <div class="u3-cf-track"><div class="u3-cf-bar-pos" style="width:22%;"></div></div>
+        <span class="u3-cf-val pos">+$3,6 MM</span>
+      </div>
+    </div>
+
+    <h3 style="color:#8C5A35; margin-top:24px;">2.3 Rentabilidad (VAN al 12 %), escenarios, sensibilidad y decisión</h3>
+    <div class="table-scroll">
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>Escenario</th>
+            <th>Convenios (A1-A2-A3)</th>
+            <th>Patrocinios (A1-A2-A3)</th>
+            <th>Flujo Acumulado Año 3</th>
+            <th>VAN privado (12 %)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Pesimista</td><td>1 – 2 – 3</td><td>0 – 0 – 1</td><td style="color:#A94442;">&minus;$30.855.400</td><td style="color:#A94442;">&minus;$27.754.230</td></tr>
+          <tr style="font-weight:bold;"><td>Base (Informe)</td><td>2 – 4 – 6</td><td>0 – 1 – 2</td><td style="color:#4E7A51;">+$3.609.200</td><td>&minus;$1.287.733 (con fondo: <span style="color:#4E7A51;">+$5.212.267</span>)</td></tr>
+          <tr><td>Optimista</td><td>3 – 5 – 8</td><td>1 – 2 – 3</td><td style="color:#4E7A51;">+$31.085.600</td><td style="color:#4E7A51;">+$20.279.857</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="u3-note-box green">
+      <strong>Decisión estratégica — Iterar, no pivotear:</strong> Mantenemos el problema y la solución (respaldados por terreno y brecha frente a referentes), e iteramos la secuencia de financiamiento: Año 0 subsidiado por fondo concursable para demostrar impacto antes de cobrar a municipios. <strong>Condición de pivote definida:</strong> si tras el piloto ningún municipio paga al menos $6 MM/año, pivotar hacia un modelo de fundación/ONG financiado por fondos y donaciones manteniendo la plataforma gratuita.
+    </div>
+
+    <!-- =====================================================
+         SECCIÓN 3: PROTOTIPO, TRL 4 Y VALIDACIÓN (04 + 02B P1)
+         ===================================================== -->
+    <div class="section-header-bar" id="prototipo-trl">
+      <h2>3. Evolución del Prototipo, Madurez TRL 4 y Validación (Act. 8.1)</h2>
+      <div style="display:flex; gap:8px; flex-wrap:wrap;">
+        <a href="entregables-u3/04_Registro_validacion_Huellas_al_lodo.xlsx" download class="pdf-btn">✅ Planilla Validación</a>
+        <a href="entregables-u3/04_Prototipo_y_validacion.md" target="_blank" class="pdf-btn">📄 Ver 04 completo</a>
+      </div>
+    </div>
+
+    <h3 style="color:#8C5A35;">3.1 Iteraciones documentadas y Madurez Tecnológica (TRL 4)</h3>
+    <div class="table-scroll">
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>Etapa / Iteración</th>
+            <th>Fecha</th>
+            <th>Cambios realizados</th>
+            <th>Evidencia / Motivo</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td style="font-weight:bold;">Iteración 0 — Concepto</td>
+            <td>Sept. 2026</td>
+            <td>Brainstorming (10 ideas), torneo, matriz frente a 5 referentes y storyboard a mano.</td>
+            <td><span class="u3-badge real">REAL</span> Feedback docente semana 8 para evitar sesgo prematuro.</td>
+          </tr>
+          <tr>
+            <td style="font-weight:bold;">Iteración 1 — Prototipo funcional</td>
+            <td>20–21 oct. 2026</td>
+            <td>Creación de <code>reportar.html</code>: mapa Leaflet/OSM, GPS, buscador Nominatim, foto obligatoria, aviso de alcance, chips de referencia, Firebase RTDB y backend local.</td>
+            <td><span class="u3-badge real">REAL</span> Atributos priorizados (Act. 5.4) y dificultades anticipadas (Act. 6.3).</td>
+          </tr>
+          <tr>
+            <td style="font-weight:bold;">Iteración 2 — Post Hito 2</td>
+            <td>8–9 nov. 2026</td>
+            <td>Rediseño móvil a pantalla completa (sin marco simulado), tarjetas con coordenadas, modo administrador protegido por SHA-256 para moderar reportes.</td>
+            <td><span class="u3-badge real">REAL</span> Decisión T2 de mejorar experiencia en celular y necesidad de moderación.</td>
+          </tr>
+          <tr>
+            <td style="font-weight:bold;">Iteración 3 — Próxima etapa</td>
+            <td>Post Hito 3</td>
+            <td>Mover aviso "no es urgencia" al inicio, campo estructurado "Estado aparente del animal", corrección de filtro "Otro sector" y estados de caso (Recibido &rarr; Resuelto).</td>
+            <td><span class="u3-badge propuesta">PROPUESTA</span> Priorizado en Actividad 8.1-4.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="step-block">
+      <h3>Nivel de Madurez Tecnológica: TRL 4 (criterio conservador)</h3>
+      <p style="margin-bottom:8px;"><strong>Cumplidos:</strong> TRL 1 (antecedentes y terreno 2-sept), TRL 2 (concepto y matriz de atributos), TRL 3 (prueba de concepto y storyboard) y <strong>TRL 4 (componentes integrados validados internamente en laboratorio)</strong>.</p>
+      <p style="margin:0;"><strong>Próximos hitos:</strong> <strong>TRL 5</strong> tras pruebas en terreno con &ge;8 vecinos (protocolo §7); <strong>TRL 6</strong> tras piloto de 6 meses financiado en La Cisterna; <strong>TRL 7</strong> con el municipio usando informes mensuales en operación real.</p>
+    </div>
+
+    <h3 style="color:#8C5A35; margin-top:24px;">3.2 Actividad 8.1: Del atributo al prototipo y decisiones de mejora</h3>
+    <div class="table-scroll">
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>Atributo</th>
+            <th>Conducta observable</th>
+            <th>Observación hoy</th>
+            <th>Mejora priorizada (Act. 8.1-4)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td style="font-weight:bold; color:#5C3A21;">Facilidad de uso</td>
+            <td>Publica reporte con foto sin ayuda en &le;180 s.</td>
+            <td><strong>Sí</strong> (mejor resuelto).</td>
+            <td>Unificar botón "Tomar o elegir foto" en móvil.</td>
+          </tr>
+          <tr>
+            <td style="font-weight:bold; color:#5C3A21;">Claridad</td>
+            <td>Explica finalidad y que no es rescate urgente.</td>
+            <td><strong>Parcial</strong> (aviso al final).</td>
+            <td>Mover aviso al inicio + enlace de contacto de emergencia.</td>
+          </tr>
+          <tr>
+            <td style="font-weight:bold; color:#5C3A21;">Localización útil</td>
+            <td>Pin a &le;50 m del punto real y referencia útil.</td>
+            <td><strong>Sí</strong> (coordenadas guardadas).</td>
+            <td>Agregar "Otro sector" al filtro y mostrar dirección aproximada.</td>
+          </tr>
+          <tr>
+            <td style="font-weight:bold; color:#5C3A21;">Información del animal <em>(nuevo)</em></td>
+            <td>Registra especie, cantidad y estado aparente.</td>
+            <td><strong>Débil</strong> (solo texto libre).</td>
+            <td>Agregar selección múltiple: delgadez, herida/cojera, cachorros, comiendo basura.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="u3-note-box">
+      <strong>Protocolo de validación real y transparencia sobre el RIA:</strong> Las mediciones 2/3, 2/3 y 1/3 de las actividades 6.1 y 6.3 son <span class="u3-badge muestra">DATOS DE MUESTRA</span> y no se presentan como evidencia empírica en el Hito 3 ni en la Tarea 3. El protocolo listo para ejecutar con &ge;8 vecinos (planilla <code>04_Registro_validacion_Huellas_al_lodo.xlsx</code>) mide autonomía (&le;180 s), comprensión sin pistas y precisión del pin (&le;50 m) contra la meta del <strong>75 %</strong>.
+    </div>
+
+    <!-- =====================================================
+         SECCIÓN 4: FINANCIAMIENTO Y POSTULACIÓN (05)
+         ===================================================== -->
+    <div class="section-header-bar" id="financiamiento">
+      <h2>4. Financiamiento y Simulación de Postulación (Act. 8.2)</h2>
+      <a href="entregables-u3/05_Financiamiento_postulacion.md" target="_blank" class="pdf-btn">📄 Ver 05 completo</a>
+    </div>
+    <p>Evaluamos los fondos disponibles según nuestra etapa <strong>TRL 4</strong> y seleccionamos el <strong>Fondo Valentín Letelier (FVL)</strong> de la Vicerrectoría de Extensión y Comunicaciones de la Universidad de Chile (convocatoria 2027 simulada, hasta $7.000.000) por su calce con innovación de impacto social y ejecución territorial, proyectando <strong>Semilla Inicia (CORFO)</strong> como siguiente paso tras el piloto. <span class="u3-badge propuesta">POSTULACIÓN SIMULADA</span></p>
+
+    <div class="step-block">
+      <h3>Ficha de Postulación Simplificada (Actividad 8.2 — Apartados a–f)</h3>
+      <ul style="margin:0; padding-left:20px; line-height:1.7;">
+        <li><strong>a) Problema:</strong> 4.049.277 perros y gatos sin supervisión en Chile (PUC/Subdere, 2022) y 934 sitios ilegales en la RM. En 5 puntos de La Cisterna los focos se concentran en ferias, obras y paraderos sin registro territorial.</li>
+        <li><strong>b) Mercado y oportunidad:</strong> Beneficiarios directos: animales callejeros. Usuarios: vecinos (30–60 años). Mercado objetivo inicial: ~12 comunas del sector sur de Santiago (≈$108 MM/año); meta Año 3: 6 comunas (≈$54 MM/año).</li>
+        <li><strong>c) Solución e innovación:</strong> Web sin descarga accesible por QR que une en un mismo dato al <strong>animal y el microbasural que lo pone en riesgo</strong> (brecha no cubierta por Quiltro Maps, AppNimal, Dogin, Litterati ni FixMyStreet).</li>
+        <li><strong>d) Competencia y barreras:</strong> El software es replicable; la barrera real es la base de datos histórica comunal, la relación con vecinos/ferias y las alianzas institucionales que financia el piloto.</li>
+        <li><strong>e) Modelo y sostenibilidad:</strong> 12 meses financiados por FVL ($6,5 MM) + aporte valorizado ($3,2 MM); luego convenios comunales de $9 MM/año (equilibrio en 4 comunas) + patrocinios RSE; Plan B como ONG/fundación.</li>
+        <li><strong>f) Apoyo recibido y requerido:</strong> Acompañamiento docente, mentores de ciencia ciudadana y conversación con el académico Felipe Díaz (DIQB). Requerimos $6,5 MM, equipo triestamental (académico + funcionario + segunda unidad como FAVET) y cartas de compromiso.</li>
+      </ul>
+    </div>
+
+    <div class="table-scroll">
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>Dimensión de Impacto (Piloto 12 meses)</th>
+            <th>Indicador</th>
+            <th>Meta propuesta</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Visibilización y territorio</td><td>Reportes válidos / Focos distintos verificados</td><td><strong>&ge; 180 reportes / &ge; 40 focos</strong></td></tr>
+          <tr><td>Bienestar animal</td><td>Registros con estado aparente / Casos derivados a fundaciones</td><td><strong>&ge; 150 registros / &ge; 20 derivados</strong></td></tr>
+          <tr><td>Respuesta institucional</td><td>% de focos verificados atendidos por el municipio en &le;30 días</td><td><strong>&ge; 50 %</strong></td></tr>
+          <tr><td>Participación y usabilidad</td><td>Vecinos activos (recurrentes) / Reporte autónomo &le;180 s / Talleres</td><td><strong>&ge; 80 (&ge;25) / &ge; 75 % / 3 talleres</strong></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <details class="u3-details">
+      <summary>📅 Ver Presupuesto FVL ($6,5 MM, control de topes), Hitos a 12 meses y Matriz de Riesgos</summary>
+      <div class="u3-details-body">
+        <p><strong>Control de topes FVL:</strong> RR.HH. externos = $2.600.000 (<strong>40,0 %</strong>, tope 40 %) · Capital = $750.000 (<strong>11,5 %</strong>, tope 30 %) · Operación = $3.150.000 (48,5 %). Cumple el 100 % de las bases 2026.</p>
+        <p><strong>Hitos clave:</strong> Mes 0 (validación corta &ge;8 vecinos y cartas de compromiso) &rarr; Mes 1–2 (MVP con estados de caso y política de privacidad) &rarr; Mes 2 (instalación 40 QR y taller) &rarr; Mes 3–6 (piloto intensivo, &ge;120 reportes, cuota 2) &rarr; Mes 7–10 (operación con municipio y fundaciones) &rarr; Mes 11–12 (evaluación de impacto, TRL 6 y propuesta de convenio).</p>
+        <p style="margin-bottom:0;"><strong>Principales riesgos mitigados:</strong> conformación triestamental (contactar FAVET y alternativa JUMP Chile), baja participación (mostrar estados de caso en letreros), privacidad de fotos (moderación y desenfoque de rostros/patentes) y confusión con urgencias veterinarias (aviso al inicio).</p>
+      </div>
+    </details>
+
+    <!-- =====================================================
+         SECCIÓN 5: DATO AL RELATO, PÓSTER A0 Y PITCH (02B + 06A + 06B)
+         ===================================================== -->
+    <div class="section-header-bar" id="hito3">
+      <h2>5. Hito 3: Del Dato al Relato, Póster A0 y Pitch de 6 Minutos</h2>
+      <div style="display:flex; gap:8px; flex-wrap:wrap;">
+        <a href="entregables-u3/06_Hito3_y_Tarea3/06A_Hito3_Contenido_poster_A0.md" target="_blank" class="pdf-btn">🖼️ Póster A0</a>
+        <a href="entregables-u3/06_Hito3_y_Tarea3/06B_Hito3_Pitch_6min_y_preguntas.md" target="_blank" class="pdf-btn">🎤 Pitch 6 min</a>
+      </div>
+    </div>
+
+    <h3 style="color:#8C5A35;">5.1 Actividad 9.1 — Del Dato al Relato</h3>
+    <div class="table-scroll">
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>Dato / Evidencia</th>
+            <th>Insight</th>
+            <th>Idea Fuerza</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>4.049.277 perros/gatos sin supervisión en Chile y 934 sitios ilegales en la RM <span class="u3-badge real">REAL</span></td>
+            <td>Ambos problemas se miden por separado; nadie registra dónde se cruzan.</td>
+            <td><em>"Contamos la basura y contamos los perros, pero nadie mira dónde se juntan."</em></td>
+          </tr>
+          <tr>
+            <td>5 puntos en La Cisterna: focos concentrados en ferias, obras y paraderos; ninguna junta de vecinos con el tema en agenda <span class="u3-badge real">REAL</span></td>
+            <td>El problema no es homogéneo: está en puntos concretos sin canal de reporte.</td>
+            <td><em>"El problema tiene dirección y número de calle."</em></td>
+          </tr>
+          <tr>
+            <td>Prototipo web funcional con foto, GPS y 6 campos; 2 iteraciones reales (oct. y nov. 2026) <span class="u3-badge real">REAL</span></td>
+            <td>Reportar puede ser tan rápido como esperar la micro, sin descargar nada.</td>
+            <td><em>"Menos de tres minutos entre ver un animal en riesgo y ponerlo en el mapa."</em></td>
+          </tr>
+          <tr>
+            <td>Margen $4,84 MM/comuna; equilibrio en 4 convenios; recuperación en Año 3 <span class="u3-badge supuesto">ESTIMACIÓN</span></td>
+            <td>Operar una comuna es acotado; el desafío es escalar convenios.</td>
+            <td><em>"Con cuatro comunas, el proyecto se paga solo."</em></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <details class="u3-details">
+      <summary>🖼️ Contenido estructurado del Póster A0 (Feria de Innovación — 25 nov. 2026)</summary>
+      <div class="u3-details-body">
+        <p><strong>Formato técnico:</strong> Impreso A0 (841 &times; 1189 mm) + PDF · Proporción ~70 % visual / 30 % texto (~470 palabras) · Legible a &ge;1 m · Herramientas en esquina inferior derecha.</p>
+        <ol style="margin:0; padding-left:20px; line-height:1.7;">
+          <li><strong>Encabezado y descripción breve:</strong> "Un mapa ciudadano de los microbasurales que ponen en riesgo a perros y gatos callejeros en La Cisterna."</li>
+          <li><strong>El Problema:</strong> Datos oficiales (4,05 M animales / 934 microbasurales RM), 5 puntos visitados y fotografía de terreno anotada con flechas.</li>
+          <li><strong>La Solución y ★ La Innovación:</strong> Flujo en 3 pasos (QR &rarr; Foto+GPS &rarr; Mapa) + diferenciador único (cruce animal + microbasural) + mini curva de valor.</li>
+          <li><strong>Etapas e Iteraciones:</strong> Línea de tiempo desde investigación hasta Iteración 1 (oct.) e Iteración 2 móvil (nov.) con capturas antes/después.</li>
+          <li><strong>Validación y Aprendizajes:</strong> Atributos, meta 75 % y aprendizajes clave de terreno y prototipado.</li>
+          <li><strong>Lean Canvas (mini) y Viabilidad:</strong> Modelo B2G + RSE, punto de equilibrio en 4 comunas y gráfico de flujo acumulado a 3 años.</li>
+          <li><strong>Objetivos, Resultados Esperados, Próximos Pasos y QR:</strong> Metas del piloto de 12 meses, enlace QR a <code>lostdah.github.io</code> y referencias APA 7.</li>
+        </ol>
+      </div>
+    </details>
+
+    <details class="u3-details">
+      <summary>🎤 Guion del Pitch de 6 Minutos (Act. 9.2) y Banco de 14 Preguntas de Defensa</summary>
+      <div class="u3-details-body">
+        <p><strong>Estructura cronometrada (~5:30 min, 2 expositores + defensa colectiva de los 5 integrantes):</strong></p>
+        <ul style="margin:0 0 14px; padding-left:20px; line-height:1.7;">
+          <li><strong>0:00–1:00 · Problema (Exp. A):</strong> Diagrama de dos círculos (4 M animales &cap; 934 microbasurales RM) + hallazgos en los 5 puntos de La Cisterna.</li>
+          <li><strong>1:00–2:00 · Solución e Innovación (Exp. A):</strong> Demo en celular/captura del reporte QR en &lt;3 min y diferenciación frente a 5 referentes.</li>
+          <li><strong>2:00–3:00 · Modelo de negocio y mercado (Exp. B):</strong> Gratis para vecinos/fundaciones; convenio municipal $9 MM/año; PE en 4 convenios; 6 comunas vecinas.</li>
+          <li><strong>3:00–4:15 · Etapas del proyecto (Exp. B):</strong> Aprendizaje de no sesgarse temprano (10 ideas) + 2 iteraciones reales + protocolo de validación con vecinos.</li>
+          <li><strong>4:15–5:15 · Plan de trabajo y proyecciones (Exp. A):</strong> TRL 4 &rarr; Piloto 12 meses en La Cisterna (FVL $6,5 MM simulado) &rarr; 6 comunas en Año 3.</li>
+          <li><strong>5:15–5:40 · Petición (Exp. B):</strong> Patrocinio académico para FVL, contactos municipales/fundaciones e invitación a escanear el QR del póster.</li>
+        </ul>
+        <p style="margin:0;">El guion textual íntegro y el <strong>banco de 14 preguntas probables con respuestas preparadas</strong> (problema, solución, innovación, prototipo, validación, negocio, riesgos y futuro) están disponibles en <a href="entregables-u3/06_Hito3_y_Tarea3/06B_Hito3_Pitch_6min_y_preguntas.md" target="_blank"><code>06B_Hito3_Pitch_6min_y_preguntas.md</code></a>.</p>
+      </div>
+    </details>
+
+    <!-- =====================================================
+         SECCIÓN 6: INVENTARIO, SUPUESTOS Y AUDITORÍA (01, 07, 08)
+         ===================================================== -->
+    <div class="section-header-bar" id="auditoria">
+      <h2>6. Inventario Unidad 3, Supuestos y Auditoría de Cumplimiento</h2>
+    </div>
+
+    <details class="u3-details">
+      <summary>📋 01 · Inventario de las 25 actividades y exigencias de la Unidad 3</summary>
+      <div class="u3-details-body">
+        <p>Trazabilidad completa de las 25 actividades de las Cátedras U3-1, U3-2, U3-3, Laboratorios U3-1, U3-2, U3-3, Hito 3 y Tarea 3. Todas las actividades de contenido, tablas obligatorias y cálculos (114 fórmulas verificadas con 0 errores) están cubiertas y coherentes entre sí. Ver detalle en <a href="entregables-u3/01_Inventario_actividades_U3.md" target="_blank"><code>01_Inventario_actividades_U3.md</code></a>.</p>
+      </div>
+    </details>
+
+    <details class="u3-details">
+      <summary>🧪 07 · Registro de supuestos, datos reales vs. muestra y elementos por validar</summary>
+      <div class="u3-details-body">
+        <ul style="margin:0; padding-left:20px; line-height:1.7;">
+          <li><span class="u3-badge real">REAL</span> Salida a terreno 2-sept-2026 (5 puntos y testimonios), entrevista a Felipe Díaz (DIQB), cifras PUC/Subdere/MMA, prototipo funcional (2 iteraciones en commits reales) y bases FVL 2026.</li>
+          <li><span class="u3-badge muestra">MUESTRA</span> Resultados 2/3, 2/3 y 1/3 de las fichas 6.3 / RIA 6.1 y los 3 reportes semilla (REP-001 a REP-003) del mapa.</li>
+          <li><span class="u3-badge supuesto">SUPUESTO</span> Precio de convenio ($9 MM/año), estructura de costos (CF $17,64 MM, CVu $4,16 MM), Q (2–4–6), patrocinios (0–1–2) e inversión inicial ($9,7 MM).</li>
+          <li><span class="u3-badge propuesta">POR GESTIONAR</span> Validación en terreno con &ge;8 vecinos, conversación de disposición a pagar con la Municipalidad de La Cisterna, equipo triestamental y cartas de compromiso.</li>
+        </ul>
+        <p style="margin:10px 0 0;">Ver documento completo en <a href="entregables-u3/07_Supuestos_y_datos_simulados.md" target="_blank"><code>07_Supuestos_y_datos_simulados.md</code></a>.</p>
+      </div>
+    </details>
+
+    <details class="u3-details">
+      <summary>✅ 08 · Auditoría de cumplimiento y contraste con la rúbrica del Hito 3</summary>
+      <div class="u3-details-body">
+        <div class="table-scroll">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Criterio Rúbrica Hito 3</th>
+                <th>Peso</th>
+                <th>Cobertura de Huellas al lodo</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>Formato y diseño del póster</td><td>5 %</td><td>Estructura A0 70/30, presupuesto de texto y recursos definidos en 06A.</td></tr>
+              <tr><td>Narrativa y claridad expositiva</td><td>10 %</td><td>Guion cronometrado (~5:30) para 2 expositores con idea fuerza visual (06B).</td></tr>
+              <tr><td>Definición y evidencia del problema</td><td>15 %</td><td>Datos oficiales (PUC/Subdere/MMA) + 5 puntos de terreno + causas raíz.</td></tr>
+              <tr><td>Innovación y diferenciación</td><td>20 %</td><td>Cruce único animal + microbasural contrastado frente a 5 plataformas reales.</td></tr>
+              <tr><td>Desarrollo y prototipado</td><td>20 %</td><td>Prototipo web funcional en producción con 2 iteraciones reales verificadas.</td></tr>
+              <tr><td>Viabilidad y modelo de negocio</td><td>15 %</td><td>Lean Canvas 9 bloques, cálculo de servilleta, PE (4 convenios), flujo 3 años y VAN.</td></tr>
+              <tr><td>Defensa y respuesta a preguntas</td><td>15 %</td><td>Participación de los 5 integrantes respaldada por banco de 14 preguntas clave.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p style="margin:0;">Ver auditoría completa e inconsistencias resueltas en <a href="entregables-u3/08_Auditoria_cumplimiento.md" target="_blank"><code>08_Auditoria_cumplimiento.md</code></a>.</p>
+      </div>
+    </details>
+
+<div class="next-step"><a href="propuesta-final.html" class="prev-link">&larr; Propuesta Final</a><a href="blogs.html" class="next-link">Blogs &rarr;</a></div>
+</div></div>
+
+    <footer class="footer-referencias">
+      <div class="footer-texto">
+        <p><strong>Referencias y Créditos:</strong></p>
+        <p>El logotipo de "Huellas al Lodo" fue generado utilizando inteligencia artificial (Gemini AI).</p>
+        <p>Proyecto académico — Facultad de Ciencias Físicas y Matemáticas, Universidad de Chile.</p>
+        <p>Créditos completos en la pestaña <a href="bibliografia.html" style="color:#8C5A35;font-weight:bold;">Bibliografía</a>.</p>
+      </div>
+    </footer>
+    <button id="backToTopBtn" class="back-to-top" title="Volver arriba" aria-label="Volver arriba">&uarr; Volver arriba</button>
+    <script src="site.js"></script>
+    <script src="admin-dev.js"></script>
+</body>
+</html>

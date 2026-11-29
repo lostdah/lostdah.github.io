@@ -701,6 +701,7 @@
   // Obtener lista de archivos del proyecto (dinámica vía /api/files con fallback completo)
   const FALLBACK_FILES = [
     { name: "uploads", is_dir: true, size: 4096, mtime: 1729500000 },
+    { name: "entregables-u3", is_dir: true, size: 4096, mtime: 1795000000 },
     { name: ".env", is_dir: false, size: 315, mtime: 1729500000 },
     { name: ".env.example", is_dir: false, size: 173, mtime: 1729500000 },
     { name: "admin-dev.js", is_dir: false, size: 71434, mtime: 1729500000 },
@@ -729,7 +730,8 @@
     { name: "requerimientos.html", is_dir: false, size: 8027, mtime: 1729500000 },
     { name: "solucion.html", is_dir: false, size: 31395, mtime: 1729500000 },
     { name: "style.css", is_dir: false, size: 62582, mtime: 1729500000 },
-    { name: "terreno.html", is_dir: false, size: 8845, mtime: 1729500000 }
+    { name: "terreno.html", is_dir: false, size: 8845, mtime: 1729500000 },
+    { name: "viabilidad-u3.html", is_dir: false, size: 28500, mtime: 1795000000 }
   ];
 
   function isHonseRelatedFile(filename) {

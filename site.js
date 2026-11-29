@@ -29,6 +29,7 @@
     'prototipado.html':          { page: 'prototipado',          group: 'solucion' },
     'reportar.html':             { page: 'reportar',             group: 'solucion' },
     'propuesta-final.html':      { page: 'propuesta-final',      group: 'solucion' },
+    'viabilidad-u3.html':        { page: 'viabilidad-u3',        group: 'solucion' },
     'blogs.html':                { page: 'blogs',                group: 'blogs' },
     'bibliografia.html':         { page: 'bibliografia',         group: 'bibliografia' },
     'quienes-somos.html':        { page: 'quienes-somos',        group: 'quienes-somos' }
